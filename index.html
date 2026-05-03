@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pan Comido</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- W3Schools / W3.CSS -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- CSS propi -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="cabecera">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container barra-navegacion">
+                <a class="logo navbar-brand" href="#"><img src="logo2.png" alt="Pan Comido"></a>
+
+                <button class="navbar-toggler boton-menu" type="button" data-bs-toggle="collapse" data-bs-target="#menuPanComido" aria-controls="menuPanComido" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="menuPanComido">
+                    <nav class="enlaces-navegacion ms-auto">
+                        <a href="#pancomido">Pan comido</a>
+                        <a href="#funcionamiento">Cómo funciona?</a>
+                        <a href="#sumate">Súmate al proyecto</a>
+                        <a href="#descargar">Páginas para imprimir</a>
+
+                        <button type="button" class="btn btn-outline-light">Buscar</button>
+                    </nav>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img class="logo-hero" src="logo.png" alt="Pan Comido">
+        </section>
+
+        <section id="pancomido" class="seccion seccion-clara">
+            <div class="container">
+                <h2>¿Qué es Pan Comido?</h2>
+                <p>Pan Comido es un proyecto que propone acercar de forma fácil, económica y compartida la cocina del día a día.</p>
+                <p>El proyecto organiza recetas, consejos y listas de ingredientes en semanas temáticas, pensadas para aprender poco a poco y ganar confianza en la cocina.</p>
+                <p>Más que un recetario, es una herramienta para mejorar tus hábitos y disfrutar cocinando.</p>
+
+                <div class="galeria-cuatro w3-animate-opacity">
+                    <img src="foto-1.jpg" alt="Foto del proyecto Pan Comido">
+                    <img src="foto-2.jpg" alt="Recetas de Pan Comido">
+                    <img src="foto-3.jpg" alt="Ingredientes de cocina">
+                    <img src="foto-4.jpg" alt="Libro Pan Comido">
+                </div>
+            </div>
+        </section>
+
+        <section id="funcionamiento" class="seccion seccion-rosa">
+            <div class="container texto-centrado">
+                <h2>¿Cómo funciona?</h2>
+                <p>Pan Comido está organizado para que sea sencillo de entender y se convierta en algo más que un libro de recetas.</p>
+                <p>El contenido se divide en diferentes semanas, cada una con una temática concreta: recetas sencillas, consejos, listas y espacios para compartir ideas.</p>
+
+                <div class="tarjetas">
+                    <article class="tarjeta card w3-card dropdown-shadow">
+                        <img src="foto-5.jpg" class="card-img-top" alt="Recetas sencillas">
+                        <div class="card-body">
+                            <p class="card-text">Una selección de recetas sencillas y asequibles.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta card w3-card dropdown-shadow">
+                        <img src="foto-6.jpg" class="card-img-top" alt="Consejos prácticos">
+                        <div class="card-body">
+                            <p class="card-text">Consejos prácticos para mejorar poco a poco.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta card w3-card dropdown-shadow">
+                        <img src="foto-7.jpg" class="card-img-top" alt="Platos y recetas">
+                        <div class="card-body">
+                            <p class="card-text">Platos pensados para reutilizar ingredientes y evitar desperdicios.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta card w3-card dropdown-shadow">
+                        <img src="foto-8.jpg" class="card-img-top" alt="Listas de ingredientes">
+                        <div class="card-body">
+                            <p class="card-text">Listas de ingredientes optimizadas para ahorrar.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="bloque-viaje">
+                    <h3>Pan Comido también es un proyecto viajero</h3>
+                    <p>El libro viaja de persona a persona, cambiando de casa cada mes. Cada participante puede cocinar, escribir, añadir ideas y seguir expandiendo el proyecto.</p>
+                </div>
+
+                <div class="mapa-contenedor">
+                    <div class="texto-mapa">
+                        <h3>¿Dónde está ahora?</h3>
+                        <p>Consulta en este mapa en qué ciudad se encuentra el libro en este momento y sigue su recorrido. Cada casa suma una nueva historia al proyecto.</p>
+                    </div>
+
+                    <iframe
+                        src="https://www.google.com/maps?q=Barcelona&output=embed"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="sumate" class="seccion seccion-lila">
+            <div class="container grid-sumate">
+                <div>
+                    <h2>Súmate al proyecto</h2>
+                    <p>Si te interesa viajar con la cocina sin complicarte la vida, este proyecto es para ti.</p>
+                    <p>Apuntarte te permite:</p>
+                    <ul>
+                        <li>Recibir nuevas recetas y semanas temáticas.</li>
+                        <li>Añadir tu ciudad al recorrido.</li>
+                        <li>Formar parte de la comunidad de Pan Comido.</li>
+                        <li>Usar el libro para cocinar y compartirlo.</li>
+                    </ul>
+
+                    <div id="carouselParticipantes" class="carousel slide foto-sumate" data-bs-ride="carousel" data-bs-interval="2600">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="foto-9.jpg" class="d-block w-100" alt="Participantes de Pan Comido 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="foto-10.jpg" class="d-block w-100" alt="Participantes de Pan Comido 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="foto-11.jpg" class="d-block w-100" alt="Participantes de Pan Comido 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="formularioPanComido" class="formulario needs-validation" novalidate>
+                    <h3>Súmate al proyecto</h3>
+
+                    <label for="nombre">Nombre*</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="ciudad">Ciudad*</label>
+                    <input type="text" id="ciudad" name="ciudad" required>
+
+                    <p>Quiero participar en*</p>
+                    <label class="check"><input type="checkbox" name="participacion" value="libro" required> Recibir el libro durante un mes</label>
+                    <label class="check"><input type="checkbox" name="newsletter" value="newsletter"> Newsletter</label>
+
+                    <p>Consentimiento*</p>
+                    <label class="check"><input type="checkbox" name="emails" value="acepto-recibir" required> Acepto recibir emails de Pan Comido</label>
+                    <label class="check"><input type="checkbox" name="privacidad" value="acepto-politica" required> Acepto la política de privacidad</label>
+
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                    <p id="mensajeFormulario" class="mensaje-formulario" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="descargar" class="seccion seccion-clara">
+            <div class="container">
+                <h2>Páginas para imprimir</h2>
+                <p>Descarga plantillas base para imprimir.</p>
+
+                <div class="botones-descarga">
+                    <a href="Recetas.pdf" download class="btn-descarga" data-img="foto-12.jpg" data-texto="Plantilla de recetas lista para imprimir.">Recetas</a>
+                    <a href="Nueva_lista.pdf" download class="btn-descarga" data-img="foto-13.jpg" data-texto="Plantilla para crear una nueva lista semanal.">Nueva lista</a>
+                </div>
+
+                <div id="previewDescarga" class="preview-descarga d-none w3-animate-opacity">
+                    <img id="imagenDescarga" class="foto-descarga" src="" alt="Página imprimible de Pan Comido">
+                    <p id="textoDescarga"></p>
+                </div>
+
+                <p>Crea tu propio recetario y adáptalo a tu rutina.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="container footer-grid">
+            <a class="logo" href="#"><img src="logo2.png" alt="Pan Comido"></a>
+            <div>
+                <p>Pan Comido © 2026</p>
+                <p class="links-footer">
+                    <a href="mailto:pancomido@gmail.com">Contacto</a> ·
+                    <a href="#sumate">Newsletter</a> ·
+                    <a href="https://www.instagram.com/pancomido_recetas" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const botonesDescarga = document.querySelectorAll('.btn-descarga');
+        const previewDescarga = document.getElementById('previewDescarga');
+        const imagenDescarga = document.getElementById('imagenDescarga');
+        const textoDescarga = document.getElementById('textoDescarga');
+
+        botonesDescarga.forEach((boton) => {
+            boton.addEventListener('click', () => {
+                botonesDescarga.forEach((b) => b.classList.remove('activo'));
+                boton.classList.add('activo');
+                imagenDescarga.src = boton.dataset.img;
+                textoDescarga.textContent = boton.dataset.texto;
+                previewDescarga.classList.remove('d-none');
+            });
+        });
+
+        const formulario = document.getElementById('formularioPanComido');
+        const mensajeFormulario = document.getElementById('mensajeFormulario');
+
+        formulario.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            if (!formulario.checkValidity()) {
+                formulario.classList.add('was-validated');
+                mensajeFormulario.textContent = 'Revisa los campos obligatorios antes de enviar.';
+                return;
+            }
+
+            const datos = Object.fromEntries(new FormData(formulario).entries());
+            localStorage.setItem('panComidoFormulario', JSON.stringify(datos));
+            mensajeFormulario.textContent = 'Gracias, te has apuntado correctamente.';
+            formulario.reset();
+            formulario.classList.remove('was-validated');
+        });
+    </script>
+</body>
+</html>
